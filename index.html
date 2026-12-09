@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valhalla | Soluciones Inteligentes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="hero-wrapper d-flex flex-column min-vh-100">
+        <nav class="navbar navbar-expand-lg py-3" data-bs-theme="dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-4" href="#home">Valhalla</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto gap-lg-4">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#service">Servicios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#faq">Preguntas</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#pricing">Precios</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section id="home" class="hero-section flex-grow-1 d-flex align-items-center text-center">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-9 col-xl-8">
+                        <h1 class="display-4 fw-bold mb-4 lh-sm">
+                            <span class="text-accent d-block">Soluciones Inteligentes</span>
+                            <span class="text-white d-block">Para Hacer Crecer</span>
+                        </h1>
+                        <p class="text-secondary-custom mx-auto mb-5">Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
+                        <form class="d-flex flex-column flex-sm-row justify-content-center align-items-stretch gap-3">
+                            <input type="email" class="form-control custom-input" placeholder="tucorreo@ejemplo.com" aria-label="Correo electrónico" required>
+                            <button type="submit" class="btn custom-btn fw-semibold">Suscribirme</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-12 col-lg-6">
+                    <h2 class="display-6 fw-bold mb-4 lh-sm">
+                        <span class="text-accent d-block">El Mejor Lugar Para</span>
+                        <span class="text-accent d-block">Auditar Tu Software</span>
+                    </h2>
+                    <p class="text-secondary-custom mb-4">Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
+                    <a href="#service" class="btn custom-btn fw-semibold">Conoce más</a>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <figure class="mb-0">
+                        <img src="assets/img/coworking.png" class="img-fluid rounded-4 recorte" alt="Imagen de una persona programando">
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="service">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-12 col-lg-6">
+                    <h2 class="display-6 fw-bold mb-4 lh-sm">
+                        <span class="text-accent d-block">Acompañamos a Equipos</span>
+                        <span class="text-accent d-block">En Toda Latinoamérica</span>
+                    </h2>
+                    <p class="text-secondary-custom mb-4">Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras crecen.</p>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="d-flex flex-column gap-4">
+                        <div class="d-flex align-items-start gap-3">
+                            <span class="icon-circle flex-shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M6 2a.5.5 0 0 1 .47.33L10 12.036l1.53-4.208A.5.5 0 0 1 12 7.5h3.5a.5.5 0 0 1 0 1h-3.15l-1.88 5.17a.5.5 0 0 1-.94 0L6 3.964 4.47 8.171A.5.5 0 0 1 4 8.5H.5a.5.5 0 0 1 0-1h3.15l1.88-5.17A.5.5 0 0 1 6 2"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h3 class="fs-5 fw-semibold mb-1">Publicación</h3>
+                                <p class="text-secondary-custom mb-0">Planea, revisa y publica cada versión con controles de calidad automáticos.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start gap-3">
+                            <span class="icon-circle flex-shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.5 2.5 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h3 class="fs-5 fw-semibold mb-1">Analítica</h3>
+                                <p class="text-secondary-custom mb-0">Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start gap-3">
+                            <span class="icon-circle flex-shrink-0">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M15.854 5.146a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708 0l-1.5-1.5a.5.5 0 0 1 .708-.708L12.5 7.793l2.646-2.647a.5.5 0 0 1 .708 0"/>
+                                    <path d="M1 14s-1 0-1-1 1-4 6-4 6 3 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h3 class="fs-5 fw-semibold mb-1">Acompañamiento</h3>
+                                <p class="text-secondary-custom mb-0">Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-12 col-lg-6">
+                    <div class="accordion accordion-flush">
+                        <details class="accordion-item" name="faq">
+                            <summary class="accordion-header">¿Cómo me registro en el servicio?<span class="accordion-icon"></span></summary>
+                            <div class="accordion-body"><strong>Déjanos tu correo</strong> y un asesor te contactará en menos de 24 horas.</div>
+                        </details>
+                        <details class="accordion-item" name="faq">
+                            <summary class="accordion-header">¿Qué debo preparar antes de empezar?<span class="accordion-icon"></span></summary>
+                            <div class="accordion-body"><strong>Acceso de lectura a tu repositorio</strong> y una breve descripción de tu producto.</div>
+                        </details>
+                        <details class="accordion-item" name="faq">
+                            <summary class="accordion-header">¿Mi empresa necesita un equipo técnico propio?<span class="accordion-icon"></span></summary>
+                            <div class="accordion-body"><strong>No.</strong> Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</div>
+                        </details>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <div class="d-flex flex-column align-items-start gap-4">
+                        <h2 class="display-6 fw-bold mb-0 lh-sm">
+                            <span class="text-accent d-block">¿Cómo podemos ayudarte?</span>
+                        </h2>
+                        <p class="text-secondary-custom mb-0">Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+                        <form class="d-flex flex-column flex-sm-row align-items-stretch gap-3 w-100">
+                            <input type="email" class="form-control custom-input" placeholder="tucorreo@ejemplo.com" aria-label="Correo electrónico" required>
+                            <button type="submit" class="btn custom-btn fw-semibold">Suscribirme</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-4">
+                <div>
+                    <span class="section-label">Testimonials</span>
+                    <h2 class="testimonials-title">What Our Client Said About Us</h2>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="testimonial-btn" id="prevTestimonial" aria-label="Anterior">←</button>
+                    <button class="testimonial-btn active" id="nextTestimonial" aria-label="Siguiente">→</button>
+                </div>
+            </div>
+
+            <div class="testimonial-track" id="testimonialTrack">
+                <article class="testimonial-card featured">
+                    <div class="testimonial-user">
+                        <div class="testimonial-avatar avatar-one">AM</div>
+                        <div>
+                            <h3>Amelia Ortiz</h3>
+                            <span>Gerente general</span>
+                        </div>
+                    </div>
+                    <p>Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="testimonial-user">
+                        <div class="testimonial-avatar avatar-two">JJ</div>
+                        <div>
+                            <h3>Jacobo Restrepo</h3>
+                            <span>CTO</span>
+                        </div>
+                    </div>
+                    <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
+                </article>
+
+                <article class="testimonial-card">
+                    <div class="testimonial-user">
+                        <div class="testimonial-avatar avatar-three">JM</div>
+                        <div>
+                            <h3>Mariana Quintero</h3>
+                            <span>Líder de producto</span>
+                        </div>
+                    </div>
+                    <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="pricing" class="pricing-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-label">Nuestros planes</span>
+                <h2 class="pricing-title">Planes diseñados para crecer contigo</h2>
+                <p class="text-secondary-custom mx-auto">
+                    Elige el plan que mejor se adapte a las necesidades de tu equipo y mantén tu software seguro y optimizado.
+                </p>
+            </div>
+
+            <div class="row g-4 justify-content-center align-items-stretch">
+                
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="pricing-card h-100">
+                        <div class="pricing-card-header">
+                            <h3>Básico</h3>
+                            <p>Ideal para proyectos pequeños.</p>
+                        </div>
+
+                        <div class="pricing-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-value">40</span>
+                            <span class="price-period">USD / mes</span>
+                        </div>
+
+                        <p class="pricing-description">Por repositorio</p>
+
+                        <ul class="pricing-features">
+                            <li>Auditoría básica de código</li>
+                            <li>Reporte de errores y vulnerabilidades</li>
+                            <li>Soporte por correo electrónico</li>
+                        </ul>
+
+                        <a href="#faq" class="btn pricing-btn">Elegir Básico</a>
+                    </article>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="pricing-card pricing-featured h-100">
+                        <span class="pricing-badge">Más popular</span>
+
+                        <div class="pricing-card-header">
+                            <h3>Pro</h3>
+                            <p>Para equipos en crecimiento.</p>
+                        </div>
+
+                        <div class="pricing-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-value">70</span>
+                            <span class="price-period">USD / mes</span>
+                        </div>
+
+                        <p class="pricing-description">Por repositorio</p>
+
+                        <ul class="pricing-features">
+                            <li>Auditoría avanzada de código</li>
+                            <li>Análisis de seguridad y rendimiento</li>
+                            <li>Acompañamiento personalizado</li>
+                        </ul>
+
+                        <a href="#faq" class="btn pricing-btn">Elegir Pro</a>
+                    </article>
+                </div>
+
+                <!-- PLAN EMPRESA -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <article class="pricing-card h-100">
+                        <div class="pricing-card-header">
+                            <h3>Empresa</h3>
+                            <p>Para organizaciones y grandes equipos.</p>
+                        </div>
+
+                        <div class="pricing-price">
+                            <span class="price-currency">$</span>
+                            <span class="price-value">110</span>
+                            <span class="price-period">USD / mes</span>
+                        </div>
+
+                        <p class="pricing-description">Por repositorio</p>
+
+                        <ul class="pricing-features">
+                            <li>Auditorías completas y continuas</li>
+                            <li>Reportes avanzados y analítica</li>
+                            <li>Soporte prioritario especializado</li>
+                        </ul>
+
+                        <a href="#faq" class="btn pricing-btn">Elegir Empresa</a>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+            <p class="mb-0">© 2026 Valhalla. Todos los derechos reservados.</p>
+            <div class="footer-links">
+                <a href="#about">Nosotros</a>
+                <a href="#services">Servicios</a>
+                <a href="#testimonials">Testimonios</a>
+                <a href="#home">Volver arriba</a>
+            </div>
+        </div>
+    </footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
